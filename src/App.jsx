@@ -3,6 +3,7 @@ import Catalogue from './page/Catalogue';
 import Contact from './page/Contact';
 import { BrowserRouter, Link, Route, Routes } from 'react-router-dom';
 import DetailsProduit from './page/DetailsProduit';
+import Formulaire from './formulaire/Formulaire';
 
 export default function App() {
   return (
@@ -20,12 +21,13 @@ export default function App() {
           </div>
           </div>
         </nav>
-        <main className='max-w-4xl px-5 py-10'>
+        <main className='w-full max-w-5xl mx-auto px-3 py-10'>
           <Routes>
             <Route path="/" element={<Accueil />} />
             <Route path="/catalogue" element={<Catalogue />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/catalogue/:id" element={<DetailsProduit />} />
+            <Route path="/nouvel-article" element={<Formulaire />} /> 
           </Routes>
         </main>
       </div>
